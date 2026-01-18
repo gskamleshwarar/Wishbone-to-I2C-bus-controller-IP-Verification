@@ -1,0 +1,72 @@
+# //  Questa Sim
+# //  Version 2024.2 linux May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# vsim -i -classdebug -msgmode both -do "set NoQuitOnFinish 1; do wave.do" optimized_debug_top_tb 
+# Start time: 22:02:39 on Feb 23,2025
+# Loading sv_std.std
+# Loading work.top(fast)
+# Loading work.wb_if(fast__1)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.wishbone(rtl)#1
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.regblock(rtl)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+# Loading work.mbyte(rtl)#1
+# Loading work.mbit(rtl)#1
+# Loading work.conditioner_mux(str)#1
+# Loading work.conditioner(str)#1
+# Loading work.filter(rtl)#1
+# Loading work.bus_state(rtl)#1
+# set NoQuitOnFinish 1
+# 1
+#  do wave.do
+# ** Error: unknown or ambiguous subcommand "tags": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 2
+# ** Error: unknown or ambiguous subcommand "update": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 3
+# ** Error: could not find wave window
+# Executing ONERROR command at macro ./wave.do line 4
+# ** Error: could not find wave window
+# Executing ONERROR command at macro ./wave.do line 5
+# ** Error: unknown or ambiguous subcommand "index": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 21
+# ** Error: unknown or ambiguous subcommand "update": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 22
+# ** Error: unknown or ambiguous subcommand "top": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 23
+run -all
+# addr: 0, data: 00, we: 0
+# addr: 0, data: c0, we: 1
+# addr: 1, data: 05, we: 1
+# addr: 2, data: 06, we: 1
+# addr: 2, data: 16, we: 0
+# addr: 2, data: 04, we: 1
+# addr: 2, data: 84, we: 0
+# addr: 1, data: 44, we: 1
+# addr: 2, data: 01, we: 1
+# addr: 2, data: 41, we: 0
+# addr: 1, data: 78, we: 1
+# addr: 2, data: 01, we: 1
+# addr: 2, data: 41, we: 0
+# addr: 2, data: 05, we: 1
+# addr: 2, data: 85, we: 0
+# ** Note: $finish    : ../testbench/top.sv(95)
+#    Time: 194245 ns  Iteration: 0  Instance: /top
+# 1
+# Break in NamedBeginStat test_flow at ../testbench/top.sv line 95

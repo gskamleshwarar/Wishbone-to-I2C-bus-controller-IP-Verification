@@ -1,0 +1,202 @@
+# VISUALIZERROOT = '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/linux_x86_64/VisualizerRls'
+# USER = 'kgowris2'
+# Siemens software version 2025.1_1 (Build on Feb 13 2025)
+# Unpublished work. Copyright 2025 Siemens
+
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -do {set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do} -statslog qrun.out/stats_log qrun_opt -appendlog -l run.log
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+livesim+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -statslog qrun.out/stats_log qrun_opt -appendlog 
+# Start time: 21:12:42 on Mar 14,2025
+# Loading Siemens Visualizer shared object '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/libqvisualizer.so'
+
+# Initiating qwavedb class logging
+
+
+# Done initiating qwavedb class logging
+# //  Questa Sim-64
+# //  Version 2025.1_1 linux_x86_64 Feb 13 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.top(fast)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+
+# 21:12:47: Loading design data...
+# 21:12:47: Loaded  design units
+# 21:12:47: Loaded  design hierarchy
+# set IterationLimit 140000
+# 140000
+# set NoQuitOnFinish 1
+# 1
+# coverage attribute -name TESTNAME -value test_top
+
+# coverage save -onexit test_top.ucdb
+
+# do wave.do
+# 21:12:55: Loading waveform header...
+# 21:12:55: Loaded  waveform header
+# Static tasks and functions will be logged.
+# 	Arrays of 1 unpacked dimension inside classes will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb class logging
+# 
+# 	Loading class filter file '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt'
+# 
+# qwavedb_dumpvars: Done initiating qwavedb class logging
+# 	Arrays of 1 unpacked dimension will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb waveform capturing
+# 
+# Info: Enabling parallel (multi-threaded) wave dumping.
+# 
+# qwavedb_dumpvars: Done initiating qwavedb waveform capturing
+# 
+
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{64} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{63} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{65} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{62} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{66} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{61} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{67} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{60} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{68} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{59} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{69} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{58} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{70} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{57} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{71} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{56} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{72} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{55} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{73} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{54} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{74} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{53} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{75} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{52} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{76} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{51} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{77} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{50} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{78} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{49} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{79} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{48} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{80} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{47} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{81} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{46} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{82} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{45} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{83} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{44} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{84} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{43} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{85} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{42} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{86} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{41} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{87} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{40} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{88} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{39} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{89} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{38} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{90} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{37} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{91} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{36} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{92} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{35} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{93} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{34} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{94} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{33} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{95} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{32} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{96} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{31} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{97} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{30} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{98} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{29} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{99} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{28} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{100} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{27} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{101} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{26} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{102} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{25} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{103} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{24} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{104} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{23} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{105} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{22} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{106} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{21} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{107} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{20} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{108} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{19} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{109} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{18} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{110} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{17} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{111} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{16} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{112} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{15} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{113} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{14} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{114} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{13} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{115} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{12} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{116} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{11} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{117} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{10} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{118} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{9} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{119} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{8} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{120} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{7} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{121} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{6} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{122} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{5} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{123} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{4} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{124} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{3} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{125} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{2} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{126} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{1} 
+# I2C_BUS WRITE Transfer: addr = 22 op   = 0 data = '{127} 
+# I2C_BUS READ Transfer: addr = 22 op   = 1 data = '{0} 
+# ** Note: $finish    : ../testbench/top.sv(248)
+#    Time: 31001205 ns  Iteration: 0  Instance: .top
+# Stopped at ../testbench/top.sv line 248
+# Break in Module top at ../testbench/top.sv line 248

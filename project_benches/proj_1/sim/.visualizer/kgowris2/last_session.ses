@@ -1,0 +1,46 @@
+<!-- THIS IS TOOL GENERATED SESSION FILE. PLEASE DO NOT MODIFY THIS -->
+<!DOCTYPE visualizer_session>
+<session version="3" skip_do_file="0">
+ <app argc="5">
+  <argv value="vsim" pos="0"/>
+  <argv value="design.bin" pos="1"/>
+  <argv value="-do" pos="2"/>
+  <argv value="set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do" pos="3"/>
+  <argv value="+_sv_debug_+vsim-64-onfinishstop-classdebug-uvmcontrol=all-msgmodeboth-permit_unmatched_virtual_intf-sv_seed123456-msglimiterror-msglimitcount20-qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc-libqrun.out/work-visualizer=design.bin-statslogqrun.out/stats_logqrun_opt-appendlog-csession=incr-csessionid=3" pos="4"/>
+ </app>
+ <window_config>
+  <dockareas top="0" left="300" right="450" bottom="266"/>
+  <taborder left="files+structure+" bottom="transcript+"/>
+  <activetab activewindow="transcript" left="structure" bottom="transcript"/>
+  <window type="files" y="0" undocked="0" x="0" visible="1" dock_location="left"/>
+  <window type="structure" y="0" undocked="0" x="0" visible="1" dock_location="left"/>
+  <window type="transcript" y="0" undocked="0" x="0" visible="1" dock_location="bottom"/>
+  <window type="rtl" y="31" height="793" width="1536" undocked="0" x="8" visible="1"/>
+  <window type="testbench" y="0" undocked="0" x="0" visible="0" dock_location="left"/>
+  <window type="wave" y="135" height="616" width="1076" undocked="1" x="348" visible="0" dock_location="bottom"/>
+  <window type="source" y="0" firstVisibleLine="2" path="/mnt/ncsudrive/k/kgowris2/lab_1_provided_files/ece745_projects/project_benches/proj1/testbench/top.sv" undocked="0" x="0" visible="1" dock_location="center"/>
+ </window_config>
+ <wave_file_mgr>
+  <waveFile waveType="0" fileName="/mnt/ncsudrive/k/kgowris2/lab_1_provided_files/ece745_projects/project_benches/proj1/sim/qwave.db" tagName="F0"/>
+ </wave_file_mgr>
+ <gui>
+  <main_window visible="1">
+   <srcbrowser instancename="top" primary="true" filepath="/mnt/ncsudrive/k/kgowris2/lab_1_provided_files/ece745_projects/project_benches/proj1/testbench/top.sv"/>
+   <sourcetclcommands>
+    <tcl command="src activate source"/>
+    <tcl command="src top 3"/>
+   </sourcetclcommands>
+   <edge_gui cur_selection="AnyEdge"/>
+  </main_window>
+  <watchTower_cur_setting curDisplayTimeUnit="-11" curRadix="2" curActiveWaveFile="F0" customDisplayTimeUnitListStr="" curDisplayTimeUnitStr="10ps">
+   <curTime lowtime="0" hightime="0"/>
+  </watchTower_cur_setting>
+  <files/>
+  <structure selection="top"/>
+  <transcript/>
+ </gui>
+ <wave_mgr sync_time_range="0"/>
+ <mem_mgr/>
+ <windows/>
+ <dut selection="top"/>
+</session>

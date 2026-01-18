@@ -1,0 +1,34 @@
+QuestaSim-64 qrun 2025.1_1 Utility 2025.02 Feb 13 2025
+Start time: 16:47:08 on Mar 30,2025
+qrun -64 -gui -visualizer -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -l run.log -f lab1_filelist.f -sv_seed 123456 -msglimit error -msglimitcount 20 -do "set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do" -debug,livesim -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -top top -covermultiuserenv -designfile design.bin 
+Creating library 'qrun.out/work'.
+QuestaSim-64 vlog 2025.1_1 Compiler 2025.02 Feb 13 2025
+Start time: 16:47:08 on Mar 30,2025
+vlog -64 -msglimit error -msglimitcount 20 -covermultiuserenv ../../../verification_ip/interface_packages/wb_pkg/src/wb_if.sv ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv ../testbench/top.sv -work qrun.out/work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr 
+-- Compiling interface wb_if
+-- Compiling interface i2c_if
+** Error: ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(13): (vlog-13006) Could not find the package (datatype_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: (vlog-13069) ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(20): near "op": syntax error, unexpected IDENTIFIER, expecting ')'.
+** Error: (vlog-13069) ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(77): near ";": syntax error, unexpected ';', expecting '('.
+** Error: ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(80): Illegal declaration after the statement near line '77'.  Declarations must precede statements.  Look for stray semicolons.
+** Error: ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(80): (vlog-2730) Undefined variable: 'i'.
+** Error: (vlog-13069) ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(80): near ")": syntax error, unexpected ')', expecting ';'.
+** Error: (vlog-13069) ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(84): near "end": syntax error, unexpected end.
+** Error: ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(91): (vlog-2730) Undefined variable: 'op'.
+** Error: ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(91): (vlog-2730) Undefined variable: 'STOP'.
+** Error: (vlog-13069) ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(98): near "op": syntax error, unexpected IDENTIFIER, expecting ')'.
+** Error: (vlog-13069) ../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv(139): near "read_op": syntax error, unexpected IDENTIFIER, expecting ')'.
+-- Compiling module top
+** Error: ../testbench/top.sv(5): (vlog-13006) Could not find the package (datatype_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: ../testbench/top.sv(6): (vlog-13006) Could not find the package (ncsu_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: ../testbench/top.sv(7): (vlog-13006) Could not find the package (wb_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: ../testbench/top.sv(8): (vlog-13006) Could not find the package (i2c_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: ../testbench/top.sv(9): (vlog-13006) Could not find the package (i2cmb_env_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: (vlog-13069) ../testbench/top.sv(88): near "#": syntax error, unexpected '#'.
+End time: 16:47:09 on Mar 30,2025, Elapsed time: 0:00:01
+Errors: 17, Warnings: 0
+End time: 16:47:09 on Mar 30,2025, Elapsed time: 0:00:01
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:  17, Warnings:   0
+  Totals: Errors:  17, Warnings:   0

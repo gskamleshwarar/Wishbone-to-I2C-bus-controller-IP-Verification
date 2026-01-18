@@ -1,0 +1,68 @@
+# //  Questa Sim-64
+# //  Version 2025.1_1 linux_x86_64 Feb 13 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# vsim -i -classdebug -msgmode both -do "set NoQuitOnFinish 1; do wave.do" "+GEN_TEST_TYPE=i2cmb_test" optimized_debug_top_tb 
+# Start time: 21:28:25 on Apr 20,2025
+# Loading sv_std.std
+# Loading work.i2c_if(fast)
+# Loading work.datatype_pkg(fast)
+# Loading work.wb_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top(fast)
+# Loading work.i2c_if(fast__2)
+# Loading work.wb_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.wishbone(rtl)#1
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.regblock(rtl)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+# Loading work.mbyte(rtl)#1
+# Loading work.mbit(rtl)#1
+# Loading work.conditioner_mux(str)#1
+# Loading work.conditioner(str)#1
+# Loading work.filter(rtl)#1
+# Loading work.bus_state(rtl)#1
+# ** Warning: (vsim-8323) $sformatf : Argument number 4 is an unpacked type, and may only be printed with the '%p' format.
+#    Time: 0 ps  Iteration: 0  Region: /i2c_pkg::i2c_transaction::convert2string File: /mnt/ncsudrive/k/kgowris2/Desktop/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_transaction.svh Line: 18
+# set NoQuitOnFinish 1
+# 1
+#  do wave.do
+# ** Error: unknown or ambiguous subcommand "tags": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 2
+# ** Error: unknown or ambiguous subcommand "update": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 3
+# ** Error: could not find wave window
+# Executing ONERROR command at macro ./wave.do line 4
+# ** Error: could not find wave window
+# Executing ONERROR command at macro ./wave.do line 5
+# ** Error: unknown or ambiguous subcommand "index": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 21
+# ** Error: unknown or ambiguous subcommand "update": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 22
+# ** Error: unknown or ambiguous subcommand "top": must be activecursor, add, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, exportvcd, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, overlay, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+# Executing ONERROR command at macro ./wave.do line 23
+add testbrowser ./*.ucdb
+coverage open ./sim_and_testplan_merged.ucdb
+# coverage read -dataset sim_and_testplan_merged ./sim_and_testplan_merged.ucdb
+# ./sim_and_testplan_merged.ucdb opened as coverage dataset "sim_and_testplan_merged"
+# End time: 21:35:23 on Apr 20,2025, Elapsed time: 0:06:58
+# Errors: 7, Warnings: 1

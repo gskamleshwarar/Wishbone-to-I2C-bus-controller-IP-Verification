@@ -1,0 +1,1 @@
+/mnt/apps/public/COE/mg_apps/questa2024.2/questasim/linux/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 8650752 +acc top -o optimized_debug_top_tb +__design_bin_path+/mnt/ncsudrive/k/kgowris2/lab_1_provided_files/ece745_projects/project_benches/lab_1/sim +__betafsm
